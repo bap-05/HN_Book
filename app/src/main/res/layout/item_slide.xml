@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CÁI NÀY LÀ QUAN TRỌNG NHẤT: Cả width và height phải là match_parent -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imgSlider"
+        android:src="@drawable/slide"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+    <!-- scaleType="centerCrop" giúp ảnh lấp đầy khung hình mà không bị méo -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
